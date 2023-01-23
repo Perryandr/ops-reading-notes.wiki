@@ -1,3 +1,6 @@
+China Spy Hack reading notes.
+
+
 1 – How is hardware hacking different from software hacking?  Hardware hacking is aimed at modifying the actual device itself. So even if firewalls or other software is upgraded, the individual still has access to the computer and all assets associated with it. 
 
 2- What are two ways for spies to alter a computer’s hardware? Alter the guys of the computer equipment by: A – interdiction, this consists of manipulating the devices as they are in transit form manufacturer to customer. The second method is called seeding. The seeding process was used in planting the chips onto the motherboards. 
