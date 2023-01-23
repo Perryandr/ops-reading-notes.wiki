@@ -16,10 +16,10 @@ CPU and and graphics cards are the most expensive units in a computer.
 
 While HHD drives are not ideal for fast performance, they are still being used for long term storage. Applications that are reading large amounts of data benefit from being on SSD drives. 
 
-~~Things I want to Learn~~
+**Things I want to Learn**
 Is the motherboard or CPU easily replaced? Do I have to start from scratch when replacing these items? 
 
-~~~homework questions ~~~
+***homework questions ***
 
 This topic matters because we must understand & know what we are working with. We cannot fix what we do not understand. Also, knowing what we should be there, we can keep an eye out for any hardware devices used to hack or sabotage our machines. 
 
