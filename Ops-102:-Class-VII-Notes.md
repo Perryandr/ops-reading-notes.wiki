@@ -44,9 +44,15 @@ SSH - Secure shell
 ##What is RDP?
 
 
-    What is Windows Remote Desktop Connection?
-    - Windows Remote Desktop Connection uses RDP to give a user remote access to a computer in a different location. The two machines must have a connection through a network or internet and certain ports must be open. 
-    What is RDP?
-    - Remote Desktop Portocol. It allows users to be remote and still see/use Windows on a different location. 
+What is Windows Remote Desktop Connection?
+
+- Windows Remote Desktop Connection uses RDP to give a user remote access to a computer in a different location. The two machines must have a connection through a network or internet and certain ports must be open. 
+
+What is RDP?
+- Remote Desktop Portocol. It allows users to be remote and still see/use Windows on a different location. 
     What is the RDP port number?
-    - We need to activate TCP/UDP port 3389 to allow RDP connections over the internet.  
+
+What is the RDP port number?
+- We need to activate TCP/UDP port 3389 to allow RDP connections over the internet.  
+
+
