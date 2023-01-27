@@ -17,7 +17,7 @@ The command prompt, AKA terminal, is a command line interpreter application. It 
 **Assignment questions**
 
 1 - What is the command prompt?
-- It is an application that allows you to interporet the command-line. It allows you to execute commands and scripts.
+- It is an application that allows you to interpret the command-line. It allows you to execute commands and scripts.
 
 2- How do I access the command prompt? 
 - Using the cmd in the windows search. You can also hit WinKey+r then type in cmd.
@@ -26,7 +26,7 @@ The command prompt, AKA terminal, is a command line interpreter application. It 
 - Ipconfig and all of its related, DXDiag, create, delete, copy, log in and out, remove, insert, and update are some of the most common commands. 
 
 4- What is windows power shell?
-- This is WIndows verson of shell. It is a cross-platform task automation solutation. It is made up of command-line shell, a scritping launguage and a configuration management framework. 
+- This is WIndows version of shell. It is a cross-platform task automation solution. It is made up of command-line shell, a scripting language and a configuration management framework. 
 
 5- What is Windows terminal? 
 - This is a host build into windows that allows you to run multiple command-line adds or shells side-by-side. It is a neat feature for those who are skilled at multitask and know what they are after.
