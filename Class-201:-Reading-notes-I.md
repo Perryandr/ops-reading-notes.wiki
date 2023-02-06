@@ -1,4 +1,4 @@
-##System Restore## 
+## System Restore
 
 A great diagnostic tool used to:
 - To restore a driver or software to a previous version prior to it reaching the current issues.
@@ -10,7 +10,7 @@ Majority of Windows problems involve issues with the three listed above.
 Usually takes 10-30 minutes for a system restore to finish. 
 
 
-##How to use System Restore
+## How to use System Restore
 - Open the control panel
 - Select System and Security
 - System
