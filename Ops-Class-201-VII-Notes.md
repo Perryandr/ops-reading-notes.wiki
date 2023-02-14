@@ -44,3 +44,9 @@ Powershell vs other languages
 ## How criminals are using PowerShell
 *IBM says most hackers are just using PowerShell through boxes now, leaving less digital footprints as they move about the internet.*
 
+- IMB's X-Force stated just 43% of attacks utilize any sort of locally installed files, with most attacks running PowerShell scripts to execute their mischievous deeds. 
+- These mostly ran on memory without significantly touching file systems, if any at all.
+- Admins can no longer solely rely on detecting malicious executable or other similar files on hard drives or other storages. 
+- IBM has also seen cases wherein complete malicious toolkits were contained in PowerShell Scripts.
+- Social engineering attacks remain just as effective as they ever were. 
+BEC (Business email compromise) are some of the leading social engineering attacks. 
