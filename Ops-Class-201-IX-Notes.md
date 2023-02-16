@@ -4,7 +4,7 @@
 - New SOP's are usually created after an incident to prevent a law suit, or fix public relations.
 - Policy answers "why."
 - SOP Answers "What, when, and why."
--Work instructions answer "how."
+- Work instructions answer "how."
 
 
 ## Why do we have SOP's, why are they important?
